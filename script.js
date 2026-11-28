@@ -42,24 +42,28 @@ function renderQuestions() {
   const container = document.getElementById('questions-container');
   container.innerHTML = '';
   
-  config.pieces.forEach(piece => {
-    if (unlocked.has(piece.id)) return;
-    
-    const card = document.createElement('div');
-    card.className = 'question-card';
-    card.innerHTML = `<h3>${piece.question}</h3><div class="choices"></div>`;
-    
-    const choicesDiv = card.querySelector('.choices');
-    piece.choices.forEach(choice => {
-      const btn = document.createElement('button');
-      btn.className = 'choice-btn';
-      btn.textContent = choice;
-      btn.onclick = () => handleAnswer(piece, choice, btn, card);
-      choicesDiv.appendChild(btn);
-    });
-    
-    container.appendChild(card);
+  // Find the next unanswered question
+  const nextPiece = config.pieces.find(piece => !unlocked.has(piece.id));
+  
+  if (!nextPiece) {
+    // All questions answered
+    return;
+  }
+  
+  const card = document.createElement('div');
+  card.className = 'question-card';
+  card.innerHTML = `<h3>${nextPiece.question}</h3><div class="choices"></div>`;
+  
+  const choicesDiv = card.querySelector('.choices');
+  nextPiece.choices.forEach(choice => {
+    const btn = document.createElement('button');
+    btn.className = 'choice-btn';
+    btn.textContent = choice;
+    btn.onclick = () => handleAnswer(nextPiece, choice, btn, card);
+    choicesDiv.appendChild(btn);
   });
+  
+  container.appendChild(card);
 }
 
 function handleAnswer(piece, choice, btn, card) {
@@ -79,6 +83,7 @@ function handleAnswer(piece, choice, btn, card) {
       card.style.transition = 'opacity 0.4s';
       setTimeout(() => {
         card.remove();
+        renderQuestions(); // Show the next question
         checkComplete();
       }, 400);
     }, 600);
