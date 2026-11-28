@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #0a1628;
+  color: #fff;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #ffd700;
+}
+
+.intro {
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.puzzle-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 4px;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto 40px;
+  aspect-ratio: 16 / 9;
+  background: #111;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+}
+
+.puzzle-piece {
+  background-size: 300% 300%;
+  background-repeat: no-repeat;
+  filter: blur(7px);
+  opacity: 0;
+  transition: opacity 0.6s ease, filter 2s ease;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.puzzle-piece.unlocked {
+  opacity: 1;
+}
+
+.puzzle-piece.clear {
+  filter: blur(0px);
+}
+
+.questions-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.question-card {
+  background: rgba(255,255,255,0.08);
+  border-radius: 12px;
+  padding: 16px;
+  text-align: left;
+}
+
+.question-card h3 {
+  margin-bottom: 12px;
+  font-size: 1.05rem;
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.choice-btn {
+  background: #1e3a5f;
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+  text-align: left;
+}
+
+.choice-btn:hover {
+  background: #2a5080;
+}
+
+.choice-btn.correct {
+  background: #2d6a4f;
+}
+
+.choice-btn.wrong {
+  background: #9b2226;
+}
+
+.choice-btn:disabled {
+  cursor: default;
+  opacity: 0.7;
+}
+
+.reveal-text {
+  font-size: 1.4rem;
+  line-height: 1.8;
+  min-height: 120px;
+  white-space: pre-line;
+  color: #ffd700;
+  font-weight: 500;
+}
+
+@media (max-width: 600px) {
+  h1 { font-size: 1.6rem; }
+  .puzzle-container { gap: 2px; }
+  .choice-btn { padding: 10px 12px; font-size: 0.95rem; }
+}

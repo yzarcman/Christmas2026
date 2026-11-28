@@ -1,0 +1,78 @@
+{
+  "title": "Christmas Stocking Mystery",
+  "pieces": [
+    {
+      "id": "p00",
+      "row": 0,
+      "col": 0,
+      "question": "What was in the small package with the palm tree sticker?",
+      "choices": ["Flip-flops", "Sunglasses", "Sunscreen", "Snorkel mask"],
+      "correct": "Flip-flops"
+    },
+    {
+      "id": "p01",
+      "row": 0,
+      "col": 1,
+      "question": "What bottle did you open that protects your skin?",
+      "choices": ["Aloe vera", "Sunscreen", "Lotion", "Water"],
+      "correct": "Sunscreen"
+    },
+    {
+      "id": "p02",
+      "row": 0,
+      "col": 2,
+      "question": "What did you find that lets you see underwater?",
+      "choices": ["Snorkel mask", "Goggles", "Binoculars", "Camera"],
+      "correct": "Snorkel mask"
+    },
+    {
+      "id": "p10",
+      "row": 1,
+      "col": 0,
+      "question": "What sweet treat from Mexico was in your stocking?",
+      "choices": ["Mexican candy", "Chocolate", "Cookies", "Gum"],
+      "correct": "Mexican candy"
+    },
+    {
+      "id": "p11",
+      "row": 1,
+      "col": 1,
+      "question": "What did you open that you’ll wear on the beach?",
+      "choices": ["Hat", "Flip-flops", "T-shirt", "Shorts"],
+      "correct": "Flip-flops"
+    },
+    {
+      "id": "p12",
+      "row": 1,
+      "col": 2,
+      "question": "What small item helps you stay cool in the sun?",
+      "choices": ["Fan", "Sunscreen", "Hat", "Water bottle"],
+      "correct": "Sunscreen"
+    },
+    {
+      "id": "p20",
+      "row": 2,
+      "col": 0,
+      "question": "What did you open that came in a colorful wrapper?",
+      "choices": ["Mexican candy", "Chips", "Gum", "Chocolate"],
+      "correct": "Mexican candy"
+    },
+    {
+      "id": "p21",
+      "row": 2,
+      "col": 1,
+      "question": "What protective item was in the clear bottle?",
+      "choices": ["Sunscreen", "Shampoo", "Conditioner", "Soap"],
+      "correct": "Sunscreen"
+    },
+    {
+      "id": "p22",
+      "row": 2,
+      "col": 2,
+      "question": "What footwear did you just unwrap for the sand?",
+      "choices": ["Sneakers", "Flip-flops", "Sandals", "Boots"],
+      "correct": "Flip-flops"
+    }
+  ],
+  "revealText": "We're going to Dreams Riviera Cancun!\nFebruary 11–17, 2027\nAll Inclusive\nSee you on the beach!"
+}
